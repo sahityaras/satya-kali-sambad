@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2025-11-01T17:37:09Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20251101173709</dc:identifier>
+    <dc:title>सत्य-कलि-संवाद</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">लेखनाथ पौड्याल</dc:creator>
+    <dc:date>2025-11-01T17:37:09Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <meta name="source_publisher" content="पं. द्वारकानाथ उपाध्याय पौड्यालय"></meta>
+    <meta name="source_edition" content="पहिलो"></meta>
+    <meta name="source_year" content="१९७६"></meta>
+    <meta name="source_isbn" content=""></meta>
+    <meta name="book_about" content="सत्य-कलि-संवाद' १९७६ सालमा प्रकाशित एक महत्त्वपूर्ण नेपाली खण्डकाव्य हो, जसमा वसन्ततिलका छन्दमा रचित ३७५ श्लोकहरू समावेश छन्। यो कृति सत्ययुग (दाजु) र कलियुग (भाइ) बीचको एक सशक्त, काव्यात्मक संवादका रूपमा संरचित छ। यस संवादमार्फत दुवै युगको चरित्रगत भिन्नता र उनीहरूबीचको वैचारिक तथा सांस्कृतिक दूरीलाई स्पष्ट पारिएको छ। मुख्य रूपमा, यसले कलियुगको आगमनपछि समग्र भारतवर्षमा सत्ययुगका गरिमामय पक्षहरू कसरी विलीन भए र यो भूखण्ड कसरी विपद्ग्रस्त र दीन-हीन बन्न पुग्यो भन्ने कुरालाई सरल र बोधगम्य रूपमा चित्रण गर्दछ। यसको एक मर्मस्पर्शी पक्ष भनेको कवि लेखनाथ पौड्यालले नेपालको गौरवगान गर्नु हो, जहाँ उनी घोषणा गर्छन् कि हिमालयको काखमा रहेको यो राष्ट्र अझै पनि सत्ययुगले बास बस्न योग्य छ। यो आकर्षक कृतिले तत्कालीन चेतनशील समाजमा प्रशस्त चर्चा र सम्मान पाएको थियो।"></meta>
+    <meta name="book_genre" content="खण्डकाव्य"></meta>
+    <meta name="book_slug" content="satya-kali-sambad"></meta>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/bhumika.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/satya-kali-sambad.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+  </spine>
+</package>
